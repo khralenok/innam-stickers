@@ -20,7 +20,12 @@ const stickers = [
   ["17-insure-your-bro", "Застрахуй братуху", "Looking out for you", "Innam mascot in a tuxedo holding an insurance document"],
   ["18-plans-changed", "Планы поменялись", "A change of scenery", "Innam mascot relaxing in a beach chair on the phone"],
   ["19-believe-in-tears", "Вьетнам слезам не верит", "One of those days", "unhappy Innam mascot sitting in the rain with travel documents"],
-  ["20-no-overstay", "Давай без оверстея", "A friendly reminder", "Innam mascot reminding a nervous traveler about his calendar"]
+  ["20-no-overstay", "Давай без оверстея", "A friendly reminder", "Innam mascot reminding a nervous traveler about his calendar"],
+  ["21-latin-please", "На латинице пж", "Lost in transliteration", "exasperated Innam mascot pointing at a name written in Latin letters"],
+  ["22-capture-the-stamp", "Штампик сними, во Вьетнам летим", "Ready for takeoff", "Innam mascot relaxing in an airplane seat while a flight attendant photographs her passport stamps"],
+  ["23-send-stamp", "Скинь штамп, родной", "Come on, buddy", "Innam mascot squatting casually with a knowing smile and an expectant gesture"],
+  ["24-we-can-but-for-what", "Можно, а зачем?", "Possible, but pointless", "skeptical Innam mascot raising an eyebrow and casually shrugging"],
+  ["25-send-stamp-not-to-bot", "Штамп, не в бота плз", "Right here, please", "Innam mascot pointing at herself with a friendly, pleading expression"]
 ];
 
 const grid = document.querySelector("#sticker-grid");
